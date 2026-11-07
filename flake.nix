@@ -1527,7 +1527,6 @@
             }
             {
               programs.git.settings = {
-                url."ssh://git@github.com/DataDog".insteadOf = "https://github.com/DataDog";
                 url."ssh://git@github.com/".pushInsteadOf = "https://github.com/";
               };
             }
@@ -1922,21 +1921,6 @@
               })
             ];
           
-          };
-          oleksiishmalko = {
-            system = "aarch64-darwin";
-            primaryUser = "oleksii.shmalko";
-            systemStateVersion = 6;
-            homeManagerStateVersion = "25.05";
-          
-            modules = [
-              ({ lib, ... }: {
-                home-manager.users."oleksii.shmalko" = {
-                  programs.git.settings.user.email = lib.mkForce "oleksii.shmalko@datadoghq.com";
-                  programs.git.settings.github.user = lib.mkForce "dd-oleksii";
-                };
-              })
-            ];
           };
         };
       
