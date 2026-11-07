@@ -1589,6 +1589,10 @@
                 claude-code
                 pi
               ];
+              home.shellAliases = {
+                pp = "env PI_CODING_AGENT_DIR=~/.pi/personal pi";
+                pw = "env PI_CODING_AGENT_DIR=~/.pi/work pi";
+              };
             }
             {
               fonts.fontconfig.enable = true;
